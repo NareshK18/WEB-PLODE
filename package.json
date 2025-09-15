@@ -1,0 +1,25 @@
+{
+  "name": "firmware-issues",
+  "version": "1.0.0",
+  "description": "For firmware bugs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NareshK18/firmware-issues.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NareshK18/firmware-issues/issues"
+  },
+  "homepage": "https://github.com/NareshK18/firmware-issues#readme",
+  "devDependencies": {
+    "@eslint/js": "^9.35.0",
+    "eslint": "^9.35.0",
+    "globals": "^16.4.0"
+  }
+}
